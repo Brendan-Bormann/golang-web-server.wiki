@@ -1,1 +1,1 @@
-Welcome to the golang-web-server wiki!
+This is some example documentation on the application.
